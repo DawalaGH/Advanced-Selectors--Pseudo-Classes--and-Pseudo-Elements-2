@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Pseudo Classes Demo</title>
+    <style>
+      /* :hover - when mouse is over the button */
+      .btn:hover {
+        background-color: #0056b3;
+        color: white;
+      }
+
+      /* :active - when the button is clicked */
+      .btn:active {
+        background-color: #003d80;
+        transform: scale(0.98);
+      }
+
+      /* :focus - when the input is selected */
+      input:focus {
+        outline: 2px solid #28a745;
+        background-color: #e9ffe9;
+      }
+
+      /* :first-child & :last-child - specific list items */
+      ul li:first-child {
+        color: red;
+      }
+      ul li:last-child {
+        color: blue;
+      }
+
+      /* Basic styling */
+      body {
+        font-family: Arial, sans-serif;
+        padding: 30px;
+        background-color: #f8f9fa;
+      }
+      .btn {
+        padding: 10px 20px;
+        background-color: #007bff;
+        color: white;
+        border: none;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+      input {
+        padding: 8px;
+        margin: 10px 0;
+        border: 1px solid #ccc;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>CSS Pseudo Classes Example</h1>
+
+    <button class="btn">Hover & Click Me</button>
+    <br /><br />
+
+    <input type="text" placeholder="Click here to focus" />
+
+    <h3>Example List</h3>
+    <ul>
+      <li>First Item (red)</li>
+      <li>Middle Item</li>
+      <li>Last Item (blue)</li>
+    </ul>
+  </body>
+</html>
